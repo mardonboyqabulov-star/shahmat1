@@ -1,0 +1,20 @@
+.box,.box2 {
+    display: flex;
+}
+
+.item {
+    width: 200px;
+    height: 200px;
+background: black;
+}
+
+.box>.item:nth-child(even) {
+    background: white;
+}
+
+.box2>.item:nth-child(even) {
+    background: black
+}
+.box2>.item:nth-child(odd){
+    background: white;
+}
